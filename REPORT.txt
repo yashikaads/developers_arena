@@ -1,0 +1,83 @@
+# Personal Expense Tracker - Analysis Report
+
+* Dataset Information
+- File Name: data.csv
+- Total Records: 50 rows
+- Total Columns: 5
+- Columns: DATE, CATEGORY, DESCRIPTION, AMOUNT, PAYMENT_METHOD
+- Date Range: January 2024 to February 2024
+
+* Data Exploration
+- Checked first 5 rows using head()
+- Checked last 5 rows using tail()
+- Checked all column names using columns
+- Checked data types using dtypes
+
+* Data Cleaning Steps
+1. Checked missing values using isnull().sum()
+2. Dropped missing values using dropna()
+3. Removed duplicate rows using drop_duplicates()
+4. Converted AMOUNT column from int to float using astype()
+
+* Analysis & Key Metrics
+
+### Metric 1: Total Expenses
+- Total Amount Spent: ₹28,809.00
+
+### Metric 2: Cash vs Card Spending
+- Cash Total: ₹8,459.00
+- Card Total: ₹20,350.00
+- Card payments are used more than Cash
+
+### Metric 3: Most Expensive Purchase
+- Description: Electronics
+- Amount: ₹3,000.00
+- Payment Method: Card
+- Date: 2024-02-15
+
+### Metric 4: Average Amount Spent
+- Average per Transaction: ₹576.18
+
+## Charts Created
+
+### Chart 1: Bar Chart - Payment Method
+- Type: Bar Chart
+- X Axis: Payment Method (Cash / Card)
+- Y Axis: Total Amount
+- Colors: Pink and Blue
+- Insight: Card spending is significantly higher than Cash
+
+### Chart 2: Pie Chart - Payment Method Split
+- Type: Pie Chart
+- Labels: Cash and Card with percentages
+- Colors: Purple and Yellow-Green
+- Insight: Card accounts for higher percentage of total spending
+
+### Chart 3: Histogram - Amount Distribution
+- Type: Histogram
+- Bins: 5
+- X Axis: Amount
+- Y Axis: Frequency
+- Insight: Most transactions are of smaller amounts
+
+* Visualization
+- File: visualization.png
+- Contains all 3 charts generated from the analysis
+
+* Key Insights
+- Card is the most preferred payment method
+- Most expensive single purchase was Electronics worth ₹3,000
+- Most daily expenses are small amounts like food and transport
+- Cash is mostly used for small everyday purchases
+- Card is mostly used for big purchases like shopping and health
+
+* Tools Used
+- Python 3
+- Pandas Library
+- Matplotlib Library
+- Numpy Library
+
+* Author
+- Name: Yashika Rohilla
+- Date: July 2026
+- Internship: The Developers Arena
